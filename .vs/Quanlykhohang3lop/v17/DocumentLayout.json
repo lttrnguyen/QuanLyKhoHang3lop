@@ -1,0 +1,1013 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\quanlykhohangdataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\quanlykhohangdataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\formhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\formhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\xuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\xuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\xuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\xuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\dalnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dalnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\thongtinxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\thongtinxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\thongtinxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\thongtinxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\quanlykhohangdataset1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\quanlykhohangdataset1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuatngay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuatngay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllxuathang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllxuathang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\dalxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dalxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\chitietkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\chitietkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\chitietkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\chitietkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\dalqlkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dalqlkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\dalnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dalnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuattheongay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuattheongay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuatngay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuatngay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaonhaphang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaonhaphang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\formhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\formhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtochitietkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtochitietkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtochitietnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtochitietnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtoctxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtoctxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtodanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtodanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtonhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtonhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtonhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtonhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtosanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtosanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\datatransferobjectlayer\\dtoxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19E9ECDE-947D-4600-9105-292905266D72}|DataTransferObjectLayer\\DataTransferObjectLayer.csproj|solutionrelative:datatransferobjectlayer\\dtoxuathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\dalnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dalnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\daldanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\daldanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\rpthoadonnhaphang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\rpthoadonnhaphang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\baocaoxuathang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\baocaoxuathang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllkhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\nhaphang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\nhaphang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\quanlykhohangdataset1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\quanlykhohangdataset1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\dataaccesslayer\\daltimkiemspkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B82CBF3-2734-48CB-9670-023E26E0F125}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\daltimkiemspkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\blldanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\blldanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\thongtinnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\thongtinnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\danhmuchang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\danhmuchang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\danhmuchang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\danhmuchang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\businesslogiclayer\\bllnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509C5ABC-29F3-4925-897F-55446B8D5381}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\bllnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\presentationlayer\\sanpham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B1ECB20-3E52-442B-8CCE-44F1273E2DC9}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\sanpham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 92,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuanlykhohangDataSet1.xsd",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.xsd",
+              "RelativeDocumentMoniker": "PresentationLayer\\QuanlykhohangDataSet1.xsd",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.xsd",
+              "RelativeToolTip": "PresentationLayer\\QuanlykhohangDataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-04-22T09:11:27.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "xuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\xuathang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\xuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\xuathang.cs",
+              "RelativeToolTip": "PresentationLayer\\xuathang.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAqwBIBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T12:32:57.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Program.cs",
+              "RelativeToolTip": "PresentationLayer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T06:47:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dangnhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\dangnhap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\dangnhap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\dangnhap.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\dangnhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T06:47:38.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Formhoadonnhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Formhoadonnhap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Formhoadonnhap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Formhoadonnhap.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\Formhoadonnhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T14:07:56.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "nhaphang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhaphang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\nhaphang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T07:43:03.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "nhaphang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhaphang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.cs",
+              "RelativeToolTip": "PresentationLayer\\nhaphang.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAASwKgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:46:01.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dangnhap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\dangnhap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\dangnhap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\dangnhap.cs",
+              "RelativeToolTip": "PresentationLayer\\dangnhap.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAhwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T06:52:51.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "xuathang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\xuathang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\xuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\xuathang.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\xuathang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T02:28:00.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "trangchu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\trangchu.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\trangchu.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\trangchu.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\trangchu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T07:45:03.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BLLxuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLxuathang.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLxuathang.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLxuathang.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T15:08:16.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "app.config",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\app.config",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\app.config",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\app.config",
+              "RelativeToolTip": "BusinessLogicLayer\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-04T01:34:04.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Thongtinxuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Thongtinxuathang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Thongtinxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Thongtinxuathang.cs",
+              "RelativeToolTip": "PresentationLayer\\Thongtinxuathang.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T01:47:06.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Thongtinxuathang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Thongtinxuathang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Thongtinxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Thongtinxuathang.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\Thongtinxuathang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T01:47:01.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DALnhaphang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhaphang.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALnhaphang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhaphang.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALnhaphang.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T11:56:42.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuanlykhohangDataSet1.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\QuanlykhohangDataSet1.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.cs",
+              "RelativeToolTip": "PresentationLayer\\QuanlykhohangDataSet1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T01:42:40.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DALxuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALxuathang.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALxuathang.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALxuathang.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAwwHoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:23:23.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "baocaoxuatngay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuatngay.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuatngay.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuatngay.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuatngay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:45:43.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "baocaoxuat.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuat.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuat.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuat.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:33:52.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "bllxuathang1.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\bllxuathang1.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\bllxuathang1.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\bllxuathang1.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\bllxuathang1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T08:16:58.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BLLnhaphang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhaphang.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLnhaphang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhaphang.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLnhaphang.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T11:57:57.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "chitietkhohang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\chitietkhohang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\chitietkhohang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\chitietkhohang.cs",
+              "RelativeToolTip": "PresentationLayer\\chitietkhohang.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAD4v6YAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T19:09:49.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "chitietkhohang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\chitietkhohang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\chitietkhohang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\chitietkhohang.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\chitietkhohang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T19:09:48.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DALqlkhohang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALqlkhohang.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALqlkhohang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALqlkhohang.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALqlkhohang.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T17:13:06.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DALnhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhanvien.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALnhanvien.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhanvien.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALnhanvien.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwF0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T07:10:52.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "baocaoxuattheongay.rpt",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuattheongay.rpt",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuattheongay.rpt",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuattheongay.rpt*",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuattheongay.rpt*",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIdSURBVDhPpZJNaBNBFMf/M7ub2NhajSDiwS96CbY2BykojaD0oF5s0YPgQYReLHgpeNCLYv0AexNRb1VUAkJcPXgQEUG89BIaxI9gqzGxH6QmXTef3Wx2nJkmNev25g8ebx7z3n/ezBv8F4wx0lhK7j6fYo3lmowMhl35HoRA3XGk/YvYW\u002BsA2vCrUEIwu1hEJltwmeDc8V5Plx4BAaXEY4J7LxLSt4q4BBS6Eiq8oGm3nXHZ1VCkS9pgfxc62/0yT\u002BASaNRLIWE6ieHB3H1EZsMyVhUKTXU37Yo0RZFeVQiuL14D1tnooBtQcEwcSO9d7aoVdefw5yFC2GG\u002BDsa/OTj228LYwmXejYrkzxkUsqZMNG0TfZkexA99lHETUqlYJ0rV5YEPqfKOG7Glo3MGRSTkx2T4JNp2\u002BzGfmMf3JzNAHijHarJIfz\u002BN0wMh2QoduRrVL9x6NqrWzUt3hjfjYMiHV1NVWNHHCJAOoMof3OBOt10T8XD24kOiv0uynFFkp8ZTrPv8NNs3\u002BpXtifawUmWZWbU6q9l16Z\u002B\u002BTXrHOHHzDPP7ND6iNvSHAtjYrkLTNDzqfQleBIU/rDhdeI1Po4l7JpyqDSTSDoKdPmwLqqhaNdh2vbHrxXWhidcZ9mXBj3yJYr3Pwf7tBnL5HLZu2YRA4O/nERzp2yVrXQJiIhWrdsUwy92/lorZyURqLP4p/YZv/eBXLK9ktQL8AbhJ7xVosbKmAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-05-03T07:37:09.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "baocaoxuatngay.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuatngay.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuatngay.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuatngay.cs",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuatngay.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAhwBgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:45:45.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "baocaoxuat.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuat.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuat.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuat.cs",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuat.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgvx4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:34:04.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "baocaonhaphang.rpt",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaonhaphang.rpt",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaonhaphang.rpt",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaonhaphang.rpt*",
+              "RelativeToolTip": "PresentationLayer\\baocaonhaphang.rpt*",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIdSURBVDhPpZJNaBNBFMf/M7ub2NhajSDiwS96CbY2BykojaD0oF5s0YPgQYReLHgpeNCLYv0AexNRb1VUAkJcPXgQEUG89BIaxI9gqzGxH6QmXTef3Wx2nJkmNev25g8ebx7z3n/ezBv8F4wx0lhK7j6fYo3lmowMhl35HoRA3XGk/YvYW\u002BsA2vCrUEIwu1hEJltwmeDc8V5Plx4BAaXEY4J7LxLSt4q4BBS6Eiq8oGm3nXHZ1VCkS9pgfxc62/0yT\u002BASaNRLIWE6ieHB3H1EZsMyVhUKTXU37Yo0RZFeVQiuL14D1tnooBtQcEwcSO9d7aoVdefw5yFC2GG\u002BDsa/OTj228LYwmXejYrkzxkUsqZMNG0TfZkexA99lHETUqlYJ0rV5YEPqfKOG7Glo3MGRSTkx2T4JNp2\u002BzGfmMf3JzNAHijHarJIfz\u002BN0wMh2QoduRrVL9x6NqrWzUt3hjfjYMiHV1NVWNHHCJAOoMof3OBOt10T8XD24kOiv0uynFFkp8ZTrPv8NNs3\u002BpXtifawUmWZWbU6q9l16Z\u002B\u002BTXrHOHHzDPP7ND6iNvSHAtjYrkLTNDzqfQleBIU/rDhdeI1Po4l7JpyqDSTSDoKdPmwLqqhaNdh2vbHrxXWhidcZ9mXBj3yJYr3Pwf7tBnL5HLZu2YRA4O/nERzp2yVrXQJiIhWrdsUwy92/lorZyURqLP4p/YZv/eBXLK9ktQL8AbhJ7xVosbKmAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-04-16T06:32:37.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "nhacungcap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhacungcap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhacungcap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhacungcap.cs",
+              "RelativeToolTip": "PresentationLayer\\nhacungcap.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAD4v5QAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T05:53:34.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "formbaocao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\formbaocao.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\formbaocao.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\formbaocao.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\formbaocao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T16:12:15.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "nhacungcap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhacungcap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhacungcap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhacungcap.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\nhacungcap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T05:27:40.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "formbaocao.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\formbaocao.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\formbaocao.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\formbaocao.cs",
+              "RelativeToolTip": "PresentationLayer\\formbaocao.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAwwBYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T16:15:25.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "nhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhanvien.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhanvien.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhanvien.cs",
+              "RelativeToolTip": "PresentationLayer\\nhanvien.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAvwHYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T18:06:22.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "nhanvien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhanvien.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhanvien.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhanvien.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\nhanvien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:24:02.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Formhoadonnhap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Formhoadonnhap.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Formhoadonnhap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\Formhoadonnhap.cs",
+              "RelativeToolTip": "PresentationLayer\\Formhoadonnhap.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAApwBAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T05:18:14.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DTOchitietkho.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOchitietkho.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOchitietkho.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOchitietkho.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOchitietkho.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T12:51:38.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DTOctxuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOctxuathang.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOctxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOctxuathang.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOctxuathang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:38:41.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DTOdanhmuc.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOdanhmuc.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOdanhmuc.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOdanhmuc.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOdanhmuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:27:38.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DTOChiTietNhapHang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOChiTietNhapHang.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOChiTietNhapHang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOChiTietNhapHang.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOChiTietNhapHang.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA0wAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:39:28.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DTOnhacungcap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOnhacungcap.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOnhacungcap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOnhacungcap.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOnhacungcap.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T08:47:58.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DTOnhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOnhanvien.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOnhanvien.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOnhanvien.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOnhanvien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:38:48.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DTOSanPham.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOSanPham.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOSanPham.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOSanPham.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T19:03:17.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BLLnhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhanvien.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLnhanvien.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhanvien.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLnhanvien.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T05:47:03.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DTOxuathang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOxuathang.cs",
+              "RelativeDocumentMoniker": "DataTransferObjectLayer\\DTOxuathang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataTransferObjectLayer\\DTOxuathang.cs",
+              "RelativeToolTip": "DataTransferObjectLayer\\DTOxuathang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T11:44:38.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DALnhacungcap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhacungcap.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALnhacungcap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALnhacungcap.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALnhacungcap.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowD4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T05:48:14.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DB.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DB.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DB.cs",
+              "RelativeToolTip": "DataAccessLayer\\DB.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T07:56:14.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DALdanhmuc.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALdanhmuc.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALdanhmuc.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALdanhmuc.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALdanhmuc.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:27:08.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "baocaoxuathang.rpt",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuathang.rpt",
+              "RelativeDocumentMoniker": "PresentationLayer\\baocaoxuathang.rpt",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\baocaoxuathang.rpt",
+              "RelativeToolTip": "PresentationLayer\\baocaoxuathang.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIdSURBVDhPpZJNaBNBFMf/M7ub2NhajSDiwS96CbY2BykojaD0oF5s0YPgQYReLHgpeNCLYv0AexNRb1VUAkJcPXgQEUG89BIaxI9gqzGxH6QmXTef3Wx2nJkmNev25g8ebx7z3n/ezBv8F4wx0lhK7j6fYo3lmowMhl35HoRA3XGk/YvYW\u002BsA2vCrUEIwu1hEJltwmeDc8V5Plx4BAaXEY4J7LxLSt4q4BBS6Eiq8oGm3nXHZ1VCkS9pgfxc62/0yT\u002BASaNRLIWE6ieHB3H1EZsMyVhUKTXU37Yo0RZFeVQiuL14D1tnooBtQcEwcSO9d7aoVdefw5yFC2GG\u002BDsa/OTj228LYwmXejYrkzxkUsqZMNG0TfZkexA99lHETUqlYJ0rV5YEPqfKOG7Glo3MGRSTkx2T4JNp2\u002BzGfmMf3JzNAHijHarJIfz\u002BN0wMh2QoduRrVL9x6NqrWzUt3hjfjYMiHV1NVWNHHCJAOoMof3OBOt10T8XD24kOiv0uynFFkp8ZTrPv8NNs3\u002BpXtifawUmWZWbU6q9l16Z\u002B\u002BTXrHOHHzDPP7ND6iNvSHAtjYrkLTNDzqfQleBIU/rDhdeI1Po4l7JpyqDSTSDoKdPmwLqqhaNdh2vbHrxXWhidcZ9mXBj3yJYr3Pwf7tBnL5HLZu2YRA4O/nERzp2yVrXQJiIhWrdsUwy92/lorZyURqLP4p/YZv/eBXLK9ktQL8AbhJ7xVosbKmAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-04-23T15:20:59.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "rpthoadonnhaphang.rpt",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\rpthoadonnhaphang.rpt",
+              "RelativeDocumentMoniker": "PresentationLayer\\rpthoadonnhaphang.rpt",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\rpthoadonnhaphang.rpt*",
+              "RelativeToolTip": "PresentationLayer\\rpthoadonnhaphang.rpt*",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIdSURBVDhPpZJNaBNBFMf/M7ub2NhajSDiwS96CbY2BykojaD0oF5s0YPgQYReLHgpeNCLYv0AexNRb1VUAkJcPXgQEUG89BIaxI9gqzGxH6QmXTef3Wx2nJkmNev25g8ebx7z3n/ezBv8F4wx0lhK7j6fYo3lmowMhl35HoRA3XGk/YvYW\u002BsA2vCrUEIwu1hEJltwmeDc8V5Plx4BAaXEY4J7LxLSt4q4BBS6Eiq8oGm3nXHZ1VCkS9pgfxc62/0yT\u002BASaNRLIWE6ieHB3H1EZsMyVhUKTXU37Yo0RZFeVQiuL14D1tnooBtQcEwcSO9d7aoVdefw5yFC2GG\u002BDsa/OTj228LYwmXejYrkzxkUsqZMNG0TfZkexA99lHETUqlYJ0rV5YEPqfKOG7Glo3MGRSTkx2T4JNp2\u002BzGfmMf3JzNAHijHarJIfz\u002BN0wMh2QoduRrVL9x6NqrWzUt3hjfjYMiHV1NVWNHHCJAOoMof3OBOt10T8XD24kOiv0uynFFkp8ZTrPv8NNs3\u002BpXtifawUmWZWbU6q9l16Z\u002B\u002BTXrHOHHzDPP7ND6iNvSHAtjYrkLTNDzqfQleBIU/rDhdeI1Po4l7JpyqDSTSDoKdPmwLqqhaNdh2vbHrxXWhidcZ9mXBj3yJYr3Pwf7tBnL5HLZu2YRA4O/nERzp2yVrXQJiIhWrdsUwy92/lorZyURqLP4p/YZv/eBXLK9ktQL8AbhJ7xVosbKmAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-04-22T07:24:27.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "BLLkhohang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLkhohang.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLkhohang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLkhohang.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLkhohang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T17:21:08.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "nhaphang.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.Designer.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\nhaphang.Designer.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\nhaphang.Designer.cs",
+              "RelativeToolTip": "PresentationLayer\\nhaphang.Designer.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAvwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T07:36:42.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "QuanlykhohangDataSet1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.Designer.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\QuanlykhohangDataSet1.Designer.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\QuanlykhohangDataSet1.Designer.cs",
+              "RelativeToolTip": "PresentationLayer\\QuanlykhohangDataSet1.Designer.cs",
+              "ViewState": "AgIAAJcVAAAAAAAAAAAmwJoVAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T07:48:48.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "sanpham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\sanpham.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\sanpham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T10:08:09.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DALtimkiemspkho.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALtimkiemspkho.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DALtimkiemspkho.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\DataAccessLayer\\DALtimkiemspkho.cs",
+              "RelativeToolTip": "DataAccessLayer\\DALtimkiemspkho.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T12:45:14.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "BLLdanhmuc.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLdanhmuc.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLdanhmuc.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLdanhmuc.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLdanhmuc.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwCAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:28:28.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "thongtinnhaphang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\thongtinnhaphang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\thongtinnhaphang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\thongtinnhaphang.cs",
+              "RelativeToolTip": "PresentationLayer\\thongtinnhaphang.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T10:13:22.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "danhmuchang.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\danhmuchang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\danhmuchang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\danhmuchang.cs",
+              "RelativeToolTip": "PresentationLayer\\danhmuchang.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIAxwJUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:14:45.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "danhmuchang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\danhmuchang.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\danhmuchang.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\danhmuchang.cs [Design]",
+              "RelativeToolTip": "PresentationLayer\\danhmuchang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:14:32.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "BLLnhacungcap.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhacungcap.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\BLLnhacungcap.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\BusinessLogicLayer\\BLLnhacungcap.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\BLLnhacungcap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T05:47:34.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "sanpham.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.Designer.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\sanpham.Designer.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.Designer.cs",
+              "RelativeToolTip": "PresentationLayer\\sanpham.Designer.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAIwK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T10:12:57.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "sanpham.cs",
+              "DocumentMoniker": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\sanpham.cs",
+              "ToolTip": "C:\\Users\\nng19\\source\\repos\\Quanlykhohang3lop\\PresentationLayer\\sanpham.cs",
+              "RelativeToolTip": "PresentationLayer\\sanpham.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T10:50:52.399Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

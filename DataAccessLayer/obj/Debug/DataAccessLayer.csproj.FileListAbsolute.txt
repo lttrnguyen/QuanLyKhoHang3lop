@@ -1,0 +1,11 @@
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataTransferObjectLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataTransferObjectLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\obj\Debug\DataAcce.E67BD773.Up2Date
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\obj\Debug\DataAccessLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\obj\Debug\DataAccessLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataTransferObjectLayer.dll.config
+C:\Users\nng19\source\repos\Quanlykhohang3lop\DataAccessLayer\bin\Debug\DataAccessLayer.dll.config

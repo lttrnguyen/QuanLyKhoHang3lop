@@ -1,0 +1,14 @@
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\BusinessLogicLayer.dll.config
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\BusinessLogicLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\BusinessLogicLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataTransferObjectLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataTransferObjectLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\obj\Debug\BusinessLogicLayer.csproj.AssemblyReference.cache
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\obj\Debug\BusinessLogicLayer.csproj.CoreCompileInputs.cache
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\obj\Debug\Business.450209FB.Up2Date
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\obj\Debug\BusinessLogicLayer.dll
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\obj\Debug\BusinessLogicLayer.pdb
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataTransferObjectLayer.dll.config
+C:\Users\nng19\source\repos\Quanlykhohang3lop\BusinessLogicLayer\bin\Debug\DataAccessLayer.dll.config
